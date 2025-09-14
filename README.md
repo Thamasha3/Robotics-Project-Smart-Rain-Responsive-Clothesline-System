@@ -46,3 +46,50 @@ when rain stops.
 • LCD Display – Shows count of the current number of clothes, number of 
 clothes set and display a warning sign if clothes limit exceeds. 
 • Serial Monitor – it prints debugging info and the count for testing.
+
+
+
+Functionality
+
+User Setup
+- User enters cloth count on the keypad.  
+- System validates input and displays confirmation on the LCD.  
+
+Rain Detected
+- Clothes are automatically pulled in.  
+- Motor runs forward until set cloth count is reached.  
+- IR sensor ensures accurate counting.  
+
+Rain Stops
+- Clothes are pushed back outside.  
+- Motor runs in reverse until all clothes are redeployed.  
+
+Safety Features
+- Debouncing ensures accurate IR sensor readings.  
+- Motor stop delay prevents abrupt stops.  
+- Limit checks prevent overextension.  
+
+Advantages
+- Automatically protects clothes from sudden rain.  
+- Reduces manual work.  
+- Prevents overloading clothesline.  
+- User-friendly interface (keypad + LCD).  
+- Breadboard simplifies power distribution.  
+- Expandable with IoT / home automation integration.  
+
+
+
+Demo Video
+Watch the video - https://drive.google.com/file/d/137ul6bCQCKfTiFLoLE43xEtOvPmoIbVE/view?usp=drive_link
+
+
+Team Members
+- Member 1  
+- Member 2  
+- Member 3  
+
+
+
+
+
+
